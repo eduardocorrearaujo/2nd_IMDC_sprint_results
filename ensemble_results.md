@@ -37,7 +37,7 @@ In this 2nd edition, 15 teams contributed with 19 dengue forecast models for all
 | [Dengue oracle M1](https://github.com/eduardocorrearaujo/dengue-oracle) — Eduardo Araujo (FGV-EMAP) |Dengue Oracle M1| [155](https://api.mosqlimate.org/registry/model/155/) | Baseline LSTM with cases, epiweek, population | Municipality, State, Health region | Dengue cases, epiweek, population | No |
 | [Dengue oracle M2](https://github.com/eduardocorrearaujo/dengue-oracle) — Eduardo Araujo (FGV/EMAp) | Dengue Oracle M1| [156](https://api.mosqlimate.org/registry/model/156/) | Baseline LSTM with covariates | Municipality, State, Health region | Dengue cases, epiweek, enso value, population, biome predominant | Yes |
 
-\* Models 131 and 141 were not included in the validation results due to methodological or reproducibility issues. Model 137 was excluded from the ensemble due to inconsistencies observed in its forecasts for 2026.
+\* Models 131 and 141 were not included in the validation results due to methodological or reproducibility issues. Model 137 and 138 were excluded from the ensemble due to inconsistencies observed in its forecasts for 2026.
 
 \** Initially, this model was associated with ID 139. However, during the 2026 forecast submission, an error in the modeling process was identified. A corrected model was then submitted, with all validation results and forecasts reassigned to model ID 158.
 
